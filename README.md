@@ -74,7 +74,6 @@ Worthy sites for security testing
 ## Performance Testing
 
 - [DemoBlaze](https://demoblaze.com/) - See About Us for a Walk through of the site and how to automate against it.
-- [Simple Travel Agency](https://blazedemo.com/index.php) - BlazeMeter demo site for performance testing.
 - [Pet Store Web](https://petstore.octoperf.com/actions/Catalog.action) - Pet store for performance testing.
 - [QuickPizza](https://github.com/grafana/quickpizza) - A GitHub repository with k6 tests for learning and evaluating performance.
 - [BlazeMeter Demo Store](https://www.demoblaze.com/)
@@ -114,7 +113,6 @@ Worthy sites for security testing
 - [Demo QA](https://demoqa.com/) - Elements, Forms, Widgets, Interactions, and Bookstore Application
 - [Automation Bookstore](https://automationbookstore.dev/) - Responsive web app for practicing automation skills, with search.
 - [GitHub users Search (API backend)](https://gh-users-search.netlify.app/) - GitHub users search with API backend to practice automation skills.
-- [Pulper is a simple CRUD (Create, Read, Update, Delete) application for managing a pulp book and magazine collection](https://thepulper.herokuapp.com/apps/pulp/)
 - [React Shopping Cart](https://react-shopping-cart-67954.firebaseapp.com/) Modern E-commerce Site - Github [repo](https://github.com/jeffersonRibeiro/react-shopping-cart)
 - [Boozang Lab](https://thelab.boozang.com/) - Website to practice test automation skills.
 - [SAP UI5 Demo Apps](https://ui5.sap.com/#/demoapps) - Demo applications built with SAP.
